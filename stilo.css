@@ -1,0 +1,140 @@
+
+.nav-cuadrados {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 5px 0 30px 0;
+}
+
+.nav-cuadrados .nav-box {
+    text-decoration: none;
+    color: black;
+}
+
+.nav-cuadrados .nav-box div {
+    width: 90px;               /* tamaño reducido */
+    height: 10px;
+    border: 6px solid #2E86C1;   /* borde más chico */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;           /* texto más pequeño */
+    font-weight: bold;
+    background: white;
+
+}
+.box:hover {
+    background-color: #D6EAF8; /* color de fondo al pasar el mouse */
+    cursor: pointer;
+}
+
+
+/*---------------------------------------*/
+h1 {
+    text-align: center;
+    color: #2E86C1;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+}
+div {
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+    background-color: #F2F3F4;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #E5E7E9;
+    color: #212F3C;
+    line-height: 1.6;
+}
+
+
+.fila {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+/* quita el subrayado azul de los enlaces */
+.link-box {
+    text-decoration: none;
+    color: inherit;
+}
+
+.box {
+    width: 150px;
+    height: 150px;
+    border: 10px solid #2E86C1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+.box:hover {
+    background-color: #D6EAF8; /* color de fondo al pasar el mouse */
+    cursor: pointer;
+}
+.box img {
+    max-width: 80px;
+    max-height: 80px;
+}
+
+/*-------------------------------*/
+.seccion-mejoras {
+    background: #f6f6f6;
+    padding: 30px;
+    border-radius: 10px;
+    width: 70%;
+    margin: 40px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.seccion-mejoras h2 {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.descripcion {
+    font-size: 16px;
+    margin-bottom: 25px;
+    text-align: center;
+    line-height: 1.6;
+}
+
+.form-mejoras {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.form-mejoras input,
+.form-mejoras textarea {
+    padding: 10px;
+    border: 2px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+}
+
+.form-mejoras button {
+    padding: 12px;
+    background: #005bbb;
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.form-mejoras button:hover {
+    background: #003f80;
+}
+
+

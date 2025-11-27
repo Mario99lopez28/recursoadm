@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Mejoras</title>
+    <link rel="stylesheet" href="stilo.css"> <!-- tu CSS general -->
+</head>
+<body>
+    <div class="nav-cuadrados">
+        <a href="index.html" class="nav-box"><div>Inicio</div></a>
+        <a href="odis.html" class="nav-box"><div>ODIS</div></a>
+        <a href="manuales.html" class="nav-box"><div>Manuales</div></a>
+        <a href="legislacion.html" class="nav-box"><div>Legislación</div></a>
+    
+    </div>
+
+
+    <section id="mejoras" class="seccion-mejoras">
+        <h2>Mejoras</h2>
+
+        <p class="descripcion">
+            Esta sección está destinada a que todo el personal administrativo pueda informar errores,
+            proponer cambios o sugerir actualizaciones sobre el material publicado.
+        </p>
+
+        <form class="form-mejoras">
+            <label for="nombre">Nombre y apellido (opcional):</label>
+            <input type="text" id="nombre" name="nombre">
+
+            <label for="dependencia">Dependencia (opcional):</label>
+            <input type="text" id="dependencia" name="dependencia">
+
+            <label for="mensaje">Detalle de la mejora o corrección:</label>
+            <textarea id="mensaje" name="mensaje" rows="6" required></textarea>
+
+            <button type="submit">Enviar sugerencia</button>
+        </form>
+    </section>
+
+</body>
+</html>
